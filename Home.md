@@ -1,4 +1,3 @@
-# qtarget 
 ## Overview
 qTarget is a FiveM interaction / targeting solution that allows you to hold a key to activate a mode that will let players target specific objects or zones to be able to interact with. 
 
