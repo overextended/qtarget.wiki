@@ -1,3 +1,5 @@
+## Home
+### [Home](home)
 ## Installation
 ### [Dependencies](Dependencies)
 ### [Installation Guide](Installation)
