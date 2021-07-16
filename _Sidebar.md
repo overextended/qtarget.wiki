@@ -1,5 +1,5 @@
 ## Installation
-### Installation Guide
+### [Installation Guide]
 ## Using qtarget
 ### [Exports](exports)
 ### [Zones](zones)
