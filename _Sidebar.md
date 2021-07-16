@@ -1,2 +1,2 @@
 Usage
-[Exports]
+[Exports](exports)
