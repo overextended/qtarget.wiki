@@ -37,6 +37,3 @@ ClearInterval = function(name)
 end
 ```
 4. As long as the dependencies have been met, and you followed these instructions properly, you should now have qtarget running on your server.
-
-# Usage
-See the [examples](EXAMPLES.md) file for examples.
