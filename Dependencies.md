@@ -1,5 +1,3 @@
-
-## Dependencies
 * [linden_inventory](https://github.com/thelindat/linden_inventory) by Linden
 * [ESX Legacy](https://github.com/esx-framework/esx-legacy) by the ESX Team
 * [PolyZone](https://github.com/mkafrin/PolyZone) by mkafrin
