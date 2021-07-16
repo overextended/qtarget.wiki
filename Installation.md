@@ -1,4 +1,3 @@
-## Installation
 qtarget is almost drag and drop, but there are couple of REALLY SIMPLE things you need to do. 
 1. Drop qtarget and PolyZone into your resources folder.
 2. Add the following to your server.cfg:
