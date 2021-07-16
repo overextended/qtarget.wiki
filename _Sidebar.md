@@ -1,5 +1,5 @@
 ## Using qtarget
-[Exports](exports)
-[Zones](zones)
-[Targets](targets)
-[Examples](examples)
+* [Exports](exports)
+* [Zones](zones)
+* [Targets](targets)
+* [Examples](examples)
