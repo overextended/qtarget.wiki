@@ -1,5 +1,6 @@
 ## Installation
-### [Installation Guide](installation)
+### [Dependencies](Dependencies)
+### [Installation Guide](Installation)
 ## Using qtarget
 ### [Exports](exports)
 ### [Zones](zones)
