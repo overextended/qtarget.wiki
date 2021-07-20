@@ -5,7 +5,7 @@ qtarget is almost drag and drop, but there are couple of REALLY SIMPLE things yo
 ensure PolyZone
 ensure qtarget
 ```
-3. Add the following snippet to, either (recommended) to the BOTTOM of `es_extended\imports.lua` or to the top of `qtarget\client\main.lua`:
+3. Add the following snippet to, either (recommended) below the ESX export in `es_extended\imports.lua` or to the top of `qtarget\client\main.lua`:
 ```lua
 ------------------------------------------------------------------------
 -- SHARED
