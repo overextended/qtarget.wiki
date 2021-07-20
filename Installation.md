@@ -5,7 +5,7 @@ qtarget is almost drag and drop, but there are couple of REALLY SIMPLE things yo
 ensure PolyZone
 ensure qtarget
 ```
-3. Add the following snippet to the BOTTOM of `es_extended\imports.lua`: 
+3. Add the following snippet to, either (recommended) to the BOTTOM of `es_extended\imports.lua` or to the top of `qtarget\client\main.lua`:
 ```lua
 ------------------------------------------------------------------------
 -- SHARED
@@ -36,4 +36,7 @@ ClearInterval = function(name)
 	Intervals[name].interval = -1
 end
 ```
+###### This snippet is incredibly useful and will be used in a majority of our releases. If you use Linden's ESX, it is already included.
+
+
 4. As long as the dependencies have been met, and you followed these instructions properly, you should now have qtarget running on your server.
